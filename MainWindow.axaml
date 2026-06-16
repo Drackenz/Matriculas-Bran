@@ -1,0 +1,186 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        d:DesignWidth="900"
+        d:DesignHeight="700"
+        x:Class="Matriculas_Bran.MainWindow"
+        Title="Matrícula Escolar">
+
+	<ScrollViewer>
+
+		<StackPanel Margin="20"
+                    Spacing="10">
+
+
+			<StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        Spacing="15">
+
+				<Border x:Name="circulo1"
+                        Width="40"
+                        Height="40"
+                        CornerRadius="20"
+                        Background="Violet"/>
+
+				<Border x:Name="circulo2"
+                        Width="40"
+                        Height="40"
+                        CornerRadius="20"
+                        Background="LightGray"/>
+
+				<Border x:Name="circulo3"
+                        Width="40"
+                        Height="40"
+                        CornerRadius="20"
+                        Background="LightGray"/>
+
+				<Border x:Name="circulo4"
+                        Width="40"
+                        Height="40"
+                        CornerRadius="20"
+                        Background="LightGray"/>
+
+			</StackPanel>
+
+			<StackPanel x:Name="panelPaso1">
+
+				<TextBlock Text="DATOS DEL ESTUDIANTE"
+                           FontSize="18"/>
+
+				<TextBlock Text="Nombres"/>
+				<TextBox x:Name="txtNombre"/>
+
+				<TextBlock Text="Apellidos"/>
+				<TextBox x:Name="txtApellido"/>
+
+				<TextBlock Text="Fecha de nacimiento"/>
+				<DatePicker x:Name="dpNacimiento"/>
+
+				<TextBlock Text="DUI o Carnet"/>
+				<TextBox x:Name="txtDocumento"/>
+
+				<TextBlock Text="Género"/>
+				<ComboBox x:Name="cbGenero">
+
+					<ComboBoxItem Content="Masculino"/>
+					<ComboBoxItem Content="Femenino"/>
+
+				</ComboBox>
+
+				<TextBlock Text="Dirección"/>
+				<TextBox x:Name="txtDireccion"/>
+
+				<TextBlock Text="Grado"/>
+				<ComboBox x:Name="cbGrado">
+
+					<ComboBoxItem Content="Primer Grado"/>
+					<ComboBoxItem Content="Segundo Grado"/>
+					<ComboBoxItem Content="Tercer Grado"/>
+					<ComboBoxItem Content="Cuarto Grado"/>
+					<ComboBoxItem Content="Quinto Grado"/>
+					<ComboBoxItem Content="Sexto Grado"/>
+
+				</ComboBox>
+
+				<TextBlock Text="Sección Preferida"/>
+				<ComboBox x:Name="cbSeccion">
+
+					<ComboBoxItem Content="A"/>
+					<ComboBoxItem Content="B"/>
+					<ComboBoxItem Content="C"/>
+
+				</ComboBox>
+
+			</StackPanel>
+
+			<StackPanel x:Name="panelPaso2"
+                        IsVisible="False">
+
+				<TextBlock Text="DATOS DEL ACUDIENTE"
+                           FontSize="18"/>
+
+				<TextBlock Text="Nombre del Acudiente"/>
+				<TextBox x:Name="txtAcudiente"/>
+
+				<TextBlock Text="Teléfono"/>
+				<TextBox x:Name="txtTelefono"/>
+
+				<TextBlock Text="Parentesco"/>
+
+				<ComboBox x:Name="cbParentesco">
+
+					<ComboBoxItem Content="Padre"/>
+					<ComboBoxItem Content="Madre"/>
+					<ComboBoxItem Content="Abuelo"/>
+					<ComboBoxItem Content="Otro"/>
+
+				</ComboBox>
+
+				<TextBox x:Name="txtOtroParentesco"
+                         Watermark="Especifique parentesco"
+                         IsVisible="False"/>
+
+				<ToggleSwitch x:Name="swEmergencia"
+                              Content="Soy contacto de emergencia"/>
+
+				<TextBox x:Name="txtPrioridad"
+                         Watermark="Prioridad 1, 2 o 3"
+                         IsVisible="False"/>
+
+			</StackPanel>
+
+			<StackPanel x:Name="panelPaso3"
+                        IsVisible="False">
+
+				<TextBlock Text="DOCUMENTOS"
+                           FontSize="18"/>
+
+				<CheckBox Content="Partida de nacimiento"/>
+				<CheckBox Content="Foto tamaño carnet"/>
+				<CheckBox Content="Último año aprobado"/>
+				<CheckBox Content="Vacunas al día"/>
+				<CheckBox Content="Constancia de conducta"/>
+				<CheckBox Content="Boleta de notas"/>
+				<CheckBox Content="Comprobante de residencia"/>
+				<CheckBox Content="Copia DUI encargado"/>
+
+			</StackPanel>
+
+			<!-- PASO 4 -->
+
+			<StackPanel x:Name="panelPaso4"
+                        IsVisible="False">
+
+				<TextBlock Text="CONFIRMACIÓN"
+                           FontSize="18"/>
+
+				<Border BorderThickness="1"
+                        Padding="10">
+
+					<TextBlock x:Name="txtResumen"/>
+
+				</Border>
+
+			</StackPanel>
+
+			<StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        Spacing="10"
+                        Margin="0,15">
+
+				<Button x:Name="btnAnterior"
+                        Content="Anterior"
+                        IsVisible="False"/>
+
+				<Button x:Name="btnSiguiente"
+                        Content="Siguiente"/>
+
+			</StackPanel>
+
+		</StackPanel>
+
+	</ScrollViewer>
+
+</Window>
